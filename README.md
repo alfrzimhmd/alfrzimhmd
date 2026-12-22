@@ -161,7 +161,7 @@ A web-based platform for monitoring air quality and weather conditions across In
 <br/>
 
 <div align="center">
-<a href="AIRVISTA_WEBSITE_URL">
+<a href="https://airvista.pages.dev/">
 <img src="https://img.shields.io/badge/LIVE_DEMO-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 </div>
