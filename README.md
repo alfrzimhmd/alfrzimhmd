@@ -140,7 +140,7 @@ An interactive platform designed to help users explore and understand cryptograp
 
 ### 🌤️ AirVista
 
-<a href="AIRVISTA_WEBSITE_URL">
+<a href="https://airvista.pages.dev/">
 <img src="assets/airvista.png" width="100%" alt="AirVista Website Preview" />
 </a>
 
