@@ -13,8 +13,17 @@
 
 <br/>
 
-<!-- Technology stack icons -->
-<img src="https://skillicons.dev/icons?i=dart,flutter,kotlin,js,react,python,html,css,php,laravel,linux,mysql,git,github,bash,vscode,arduino&theme=dark&perline=17" height="40" />
+
+<!-- Technology Stack Icons -->
+<div align="center">
+
+<!-- Row 1: Programming Languages & Frameworks -->
+<img src="https://skillicons.dev/icons?i=dart,flutter,kotlin,python,js,ts,react,nextjs,html,css,tailwind,php,laravel,nodejs,vite&theme=dark" height="42" />
+
+<br/>
+
+<!-- Row 2: Tools, Database & Environment -->
+<img src="https://skillicons.dev/icons?i=linux,bash,mysql,firebase,git,github,docker,vscode,cloudflare,figma,arduino&theme=dark" height="42" />
 
 </div>
 
@@ -171,6 +180,28 @@ A web-based platform for monitoring air quality and weather conditions across In
 </tr>
 </table>
 
+
+<!-- More Projects Button -->
+<div align="center">
+
+<br/>
+
+<a href="https://github.com/alfrzimhmd?tab=repositories">
+  <img
+    src="https://img.shields.io/badge/🚀_EXPLORE_ALL_PROJECTS-24283B?style=for-the-badge&logo=github&logoColor=7DCFFF&labelColor=1A1B27&color=24283B"
+    alt="Explore All Projects"
+    height="48"
+  />
+</a>
+
+<br/>
+
+<p>
+  <sub>Discover more of my work, experiments, and creations.</sub>
+</p>
+
+</div>
+
 ---
 
 <!-- ==================== GITHUB PROJECT MAP ==================== -->
@@ -214,23 +245,31 @@ A web-based platform for monitoring air quality and weather conditions across In
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:24283B,100:7DCFFF&height=90&section=header&text=CONNECT%20WITH%20ME&fontSize=26&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" />
+<h2>CONNECT WITH ME</h2>
+ 
+<!-- Social Media Links -->
+<div align="center">
 
-<!-- Social and project links -->
-
-<a href="https://github.com/alfrzimhmd">
-<img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=white" />
+<a href="mailto:mhmdalfrzi.03@gmail.com">
+  <img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/mhmd-alfrzi-80b15334b/">
+  <img src="https://img.shields.io/badge/LinkedIn-24283B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/mhmdalfrz_11/">
+  <img src="https://img.shields.io/badge/Instagram-1A1B27?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
 </a>
 
-<a href="https://chiperlab.pages.dev/">
-<img src="https://img.shields.io/badge/CipherLab-24283B?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" />
-</a>
+<br/>
 
 Thanks for visiting my profile!
 
 **Keep Learning · Keep Building · Keep Exploring**
 
 </div>
+
 
 <!-- ==================== FOOTER ==================== -->
 
